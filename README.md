@@ -7,7 +7,7 @@ Student: Nikita Senkin
 | Lab | Topic | Folder |
 |---|---|---|
 | 1 | Representation of undirected and directed graphs. Graph characteristics. Riga Bridges Problem | [lab1](lab1) |
-| 2 | – | [lab2](lab2) |
+| 2 | Dijkstra's algorithm for shortest paths. Road network of Latvia | [lab2](lab2) |
 | 3 | – | [lab3](lab3) |
 
 ## Requirements
