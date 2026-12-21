@@ -1,0 +1,7 @@
+[out:json][timeout:180];
+way["bridge"]["bridge"!="no"]["highway"](56.895,24.02,57.035,24.21)->.h;
+way["bridge"]["bridge"!="no"]["railway"](56.895,24.02,57.035,24.21)->.r;
+(.h;.r;);
+out body geom;
+(way["place"~"island|islet"](56.895,24.02,57.035,24.21););
+out body geom;
