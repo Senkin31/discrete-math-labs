@@ -1,0 +1,49 @@
+# Greatest common divisor of two unary numbers, Lab 3 (task 11)
+input: '1111*11'
+blank: ' '
+start state: q0
+table:
+  q0:
+    ['1', 'e']: R
+    '*': {L: q1}
+  q1:
+    ['e', 'x']: L
+    '1': {write: 'x', R: q2}
+    ' ': {R: q4}
+  q2:
+    ['x', 'e', '*', 'y']: R
+    '1': {write: 'y', L: q3}
+    ' ': {L: q9}
+  q3:
+    ['y', 'e']: L
+    '*': {L: q1}
+  q4:
+    ['x', 'e', '*', 'y']: R
+    '1': {L: q5}
+    ' ': {L: q7}
+  q5:
+    'y': {write: 'e', L: q5}
+    'e': L
+    '*': {L: q6}
+  q6:
+    'e': L
+    'x': {write: '1', L: q6}
+    ' ': {R: q0}
+  q7:
+    ['y', 'e']: {write: ' ', L: q7}
+    '*': {write: ' ', L: q8}
+  q8:
+    'e': {write: ' ', L: q8}
+    'x': {write: '1', L: q8}
+    ' ': {R: qH}
+  q9:
+    'y': {write: '1', L: q9}
+    'e': L
+    '*': {L: q10}
+  q10:
+    'e': L
+    'x': {write: 'e', L: q10}
+    ['1', ' ']: {R: q11}
+  q11:
+    'e': {write: '1', R: q0}
+  qH:

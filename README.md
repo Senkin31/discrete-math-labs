@@ -8,7 +8,7 @@ Student: Nikita Senkin
 |---|---|---|
 | 1 | Representation of undirected and directed graphs. Graph characteristics. Riga Bridges Problem | [lab1](lab1) |
 | 2 | Dijkstra's algorithm for shortest paths. Road network of Latvia | [lab2](lab2) |
-| 3 | – | [lab3](lab3) |
+| 3 | Turing machine: greatest common divisor in unary | [lab3](lab3) |
 
 ## Requirements
 
